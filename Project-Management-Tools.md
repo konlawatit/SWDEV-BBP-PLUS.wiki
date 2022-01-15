@@ -67,6 +67,12 @@
 | Audit logs | Anonymous access |
 | IP allowlisting | Data residency |
 
+
+### Features หลักของ Jira
+* `Project and issue tracking` ช่วยในการจัดการ Project และการติดตามปัญหาและการทำงานที่เกิดขึ้น
+* `Scrum and kanban support` ช่วยการบริหารจัดการเวลาของทีมโปรเจคที่มีขนาดเล็ก ทำให้สามารถโฟกัสกับงานเพื่อทำให้สำเร็จตามกำหนดได้ดีขึ้น
+* `Roadmaps` ช่วยในการกำหนดแนวทางในการพัฒนาให้แก่สมาชิกโปรเจค
+
 ### จุดเด่นของ Jira
 * มีระบบในการติดตามปัญหาและสามารถติดตามโปรเจคที่มีการใช้ third-parties software’s
 * เหมาะกับผู้ใช้หลากหลายประเภท เช่น Developers, Project managers, Engineers และ ผู้ที่ไม่มีความรู้ด้าน Technical โดยจะมี Template ต่างๆให้เลืองใช้อย่างเหมาะสม
