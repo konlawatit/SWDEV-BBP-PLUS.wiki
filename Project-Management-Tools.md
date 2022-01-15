@@ -113,8 +113,8 @@
 * `SpreadSheets & Databases` สำหรับเก็บข้อมูลของตัวโปรเจค หรือ flow การทำงาน
 
 
-![](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/60ed63a396f6ea2ab24bfab6_QWUCngR1uRMs7DhwlF6AwR9GFNLWupWGui81HwEE0BfCk0xENIWQRxMZzacIhKUr85PNMTyvfUvmxtOenK1wOMpQ_BFLGCzoW2im1PlDFY7980R53hdzoVBnmwNAhNBpJpsMHjGl.png)
-![](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/60ed63a368a44c7616f462c0_0rj73c-O4-HYWXt9gHeDoChgmoiY25WBu2Edex7osP2vaBJFeaNj8sMM3eCCKoPoI0jpJtY_OgYKwYnW3W2UMJvlt77OQNmLLULvcBCPObhkq0_e-yGWRIU0mavFSNPC1vts2V7Q.png)
+![](https://images.ctfassets.net/spoqsaf9291f/5mWycBzu7P7y0gk1xmosVK/c30ccc85174ebd422b60cb8854242da1/build-with-me-project.png)
+![](https://images.ctfassets.net/spoqsaf9291f/1NDwXQmZDsuMDEKdhSu8Iu/950417c7ce2c5266c04d5d8464de6814/table-view-databases.png)
 
 ### จุดเด่นของ Notion
 * มี features การทำงานที่หลากหลายไม่ได้ถูกออกแบบมาแค่เพื่อให้จดโน้ตเท่านั้น Notion ยังสามารถช่วยให้คุณจัดการ Task สร้าง Wiki หรือสร้าง Data Base ได้ด้วย
