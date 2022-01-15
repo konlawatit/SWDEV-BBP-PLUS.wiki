@@ -24,6 +24,12 @@
 | Customer Support | Individual/Group Task Assignment |
 | Voting Options | Discussions |
 
+### Features หลักของ Trello
+* `Detailed & Quick Overviews of Front/Back Cards` มีการแสดงผลภาพรวมเป็น board ที่มีรายละเอียดและง่ายต่อการมองภาพรวม
+* `Activity Logs` เป็นการเก็บข้อมูล event logs การทำงานของโปรเจค ช่วยในการ backup ข้อมูล
+* `Easy, Drag-and-Drop Editing` เป็นรูปแบบในการ edit ที่มีความง่ายต่อการใช้งาน
+* `Automated Email Notifications` ที่ใช้ในการส่งการแจ้งเตือนไปยังสมาชิกในโปรเจค
+
 ### จุดเด่นของ Trello
 * เป็นซอฟต์แวร์ฟรี มีการพัฒนาอย่างต่อเนื่อง
 * เป็นซอฟต์แวร์ที่ช่วยในการบริหารจัดการงานแต่ละส่วนได้เป็นอย่างดี สามารถลดกระบวนการการทำงานบางอย่างลงไปได้
