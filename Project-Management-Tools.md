@@ -65,8 +65,15 @@
 * มีระบบในการติดตามปัญหาและสามารถติดตามโปรเจคที่มีการใช้ third-parties software’s
 * เหมาะกับผู้ใช้หลากหลายประเภท เช่น Developers, Project managers, Engineers และ ผู้ที่ไม่มีความรู้ด้าน Technical โดยจะมี Template ต่างๆให้เลืองใช้อย่างเหมาะสม
 * มีส่วนขยาย (add-ons) ให้ใช้จำนวนมาก
-* Jira จะบันทึกกิจกรรมของงานไว้อย่างชัดเจน ทำให้สามารถตรวจสอบหาต้นตอความผิดพลาดง่ายขึ้น
-* Jira สามารถรวบรวมและสรุปข้อมูลที่เกิดขึ้นตามจริงเพื่อใช้ชี้วัดประสิทธิภาพของทีมด้านต่างๆ เป็นข้อมูลที่แม่นยำสำหรับหัวหน้าหรือผู้บริหารสำหรับประเมินประสิทธิภาพ
+* บันทึกกิจกรรมของงานไว้อย่างชัดเจน ทำให้สามารถตรวจสอบหาต้นตอความผิดพลาดง่ายขึ้น
+* สามารถรวบรวมและสรุปข้อมูลที่เกิดขึ้นตามจริงเพื่อใช้ชี้วัดประสิทธิภาพของทีมด้านต่างๆ เป็นข้อมูลที่แม่นยำสำหรับหัวหน้าหรือผู้บริหารสำหรับประเมินประสิทธิภาพ
+
+![scrum board](https://wac-cdn-2.atlassian.com/image/upload/f_auto,q_auto/dam/jcr:858144d1-e857-4ab8-8861-2a71112e7a37/JSW-tour-board.png?cdnVersion=167)
+
+![project releases](https://wac-cdn-2.atlassian.com/image/upload/f_auto,q_auto/dam/jcr:a90c9bc3-6fd8-42f3-ab09-59683eec7cc3/JSW-tour-releases.png?cdnVersion=167)
+
+![product roadmap](https://wac-cdn-2.atlassian.com/image/upload/f_auto,q_auto/dam/jcr:bf366bf2-c384-404f-9fb2-46c54d17fd3d/ss-product-roadmap.png?cdnVersion=167)
+
 # 3. Asana
 # 4. Redmine
 ![redmine](https://upload.wikimedia.org/wikipedia/commons/8/80/Redmine_logo_v1.png)
