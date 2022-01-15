@@ -35,10 +35,20 @@
 
 ![](https://blog.trello.com/hs-fs/hubfs/Screen%20Shot%202020-01-02%20at%201.58.08%20PM%20(1).png?width=1600&name=Screen%20Shot%202020-01-02%20at%201.58.08%20PM%20(1).png)
 
-# 2. Jira
-## ข้อมูล ... 
+# 2. [Jira](https://www.atlassian.com/software/jira)
+
+<p>
+  <img src="https://i.imgur.com/w8PUiYL_d.webp?maxwidth=760&fidelity=grand" alt="" width="400" />
+</p>
+
+> Jira Software เป็นเครื่องมือจัดการ Project ที่จะคอยเข้ามาช่วยจัดการ Bug tracking, Issue tracking, Agile project management และรวมถึง Plan, Track, Release และทำ Report ได้
+### จุดเด่นของ Jira
+* มีระบบในการติดตามปัญหาและสามารถติดตามโปรเจคที่มีการใช้ third-parties software’s
+* เหมาะกับผู้ใช้หลากหลายประเภท เช่น Developers, Project managers, Engineers และ ผู้ที่ไม่มีความรู้ด้าน Technical โดยจะมี Template ต่างๆให้เลืองใช้อย่างเหมาะสม
+* มีส่วนขยาย (add-ons) ให้ใช้จำนวนมาก
+* Jira จะบันทึกกิจกรรมของงานไว้อย่างชัดเจน ทำให้สามารถตรวจสอบหาต้นตอความผิดพลาดง่ายขึ้น
+* Jira สามารถรวบรวมและสรุปข้อมูลที่เกิดขึ้นตามจริงเพื่อใช้ชี้วัดประสิทธิภาพของทีมด้านต่างๆ เป็นข้อมูลที่แม่นยำสำหรับหัวหน้าหรือผู้บริหารสำหรับประเมินประสิทธิภาพ
 # 3. Asana
-## ข้อมูล ... 
 # 4. Redmine
 ![redmine](https://upload.wikimedia.org/wikipedia/commons/8/80/Redmine_logo_v1.png)
 > Redmine เป็นเว็บแอพพลิเคชั่นสำหรับทำ Project Management พัฒนาโดยใช้ Ruby on Rails framework จุดเด่นอยู่ที่ความง่ายในการปรับแต่งการใช้งาน และเป็นซอฟต์แวร์โอเพนซอร์สใช้สัญญาอนุญาติแบบ GNU General Public License v2 (GPL)
