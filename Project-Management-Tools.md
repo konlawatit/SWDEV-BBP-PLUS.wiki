@@ -170,7 +170,7 @@ Due times—Specify the time something is due so you don’t miss a deadline, an
 * JIRA Cloud—Create a smooth two-way sync between Asana and JIRA to prevent duplicate work while keeping information where teams want to see it.
 * Harvest—A built-in timer so you can track time on any task without leaving Asana.
 
-### ข้อดีของ Asana 
+### จุดเด่น Asana 
 ที่เหมาะเป็นแพลตฟอร์มในการทำงานและบริหารทีมก็คือการที่เป็น All-in-one Platform ไม่ว่าจะเป็นในเรื่องของการจัดการโปรเจค การจัดการงานพร้อม Reporting การสื่อสารระหว่างทีม การควบคุมดูแลโปรเจค รวมไปถึง Integration ระหว่างแอปพลิเคชันต่างๆ
 
 * Asana แนะนำสำหรับ
