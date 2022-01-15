@@ -106,6 +106,20 @@
 # 5. Notion
 ![Notion](https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2020/05/eyecatch_notion-960x504.png)
 > Notion เป็นซอฟต์แวร์ที่ช่วยให้คนบริหารจัดการชีวิตส่วนตัวและช่วยให้ธุรกิจบริหารจัดการงาน ซึ่งจุดเด่นที่ทาง Notion พยายามที่จะโฆษณาคือมันเป็นทั้งเครื่องมือที่ช่วยทั้งเรื่องของ Notes, Tasks, Wikis และ Databases
+### Features หลักของ Notion
+* `Notes & Doc` ช่วยในการจด Task งานต่าง ๆ หรือ To Do List ในแต่ละวัน (ทำเป็น Checklist ได้) ซึ่งทาง Notion กล่าวว่าแค่ตัว Notion ก็สามารถเข้ามาแทนที่การทำงานของ Google Docs, Evernote หรือแอปสำหรับจดบันทึกอื่น ๆ ได้เลย
+* `Task Management` ที่ใน Notion ก็มีไม่น้อยหน้าเครื่องมือตัวอื่น ๆ ที่เราได้กล่าวไป โดย Notion สามารถจัดรูปแบบมุมมองได้หลากหลายไม่ว่าจะเป็น Kanban Board, List, Table และรูปแบบอื่น ๆ ที่เราสามารถกำหนดได้ ตาม Workflow ของการทำงาน
+* `Teamwork` เป็นเหมือนฟีเจอร์ในการรวมทั้งทีมให้อยู่ในแพลตฟอร์มพื้นที่เดียวกัน มีประโยชน์ในการจัดการ Project ที่ต้องการจะแจ้งข่าวสาร ความคืบหน้า ทิศทางในอนาคตรวมถึง Roadmap ของแต่ละโปรเจกต์ หรือจะแบ่งเป็นแผนกแต่ละแผนกในบริษัทก็ได้เหมือนกัน
+* `SpreadSheets & Databases` สำหรับเก็บข้อมูลของตัวโปรเจค หรือ flow การทำงาน
+
+
+![](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/60ed63a396f6ea2ab24bfab6_QWUCngR1uRMs7DhwlF6AwR9GFNLWupWGui81HwEE0BfCk0xENIWQRxMZzacIhKUr85PNMTyvfUvmxtOenK1wOMpQ_BFLGCzoW2im1PlDFY7980R53hdzoVBnmwNAhNBpJpsMHjGl.png)
+![](https://assets-global.website-files.com/5ef30243b02a260f4e3aded8/60ed63a368a44c7616f462c0_0rj73c-O4-HYWXt9gHeDoChgmoiY25WBu2Edex7osP2vaBJFeaNj8sMM3eCCKoPoI0jpJtY_OgYKwYnW3W2UMJvlt77OQNmLLULvcBCPObhkq0_e-yGWRIU0mavFSNPC1vts2V7Q.png)
+
+### จุดเด่นของ Notion
+* มี features การทำงานที่หลากหลายไม่ได้ถูกออกแบบมาแค่เพื่อให้จดโน้ตเท่านั้น Notion ยังสามารถช่วยให้คุณจัดการ Task สร้าง Wiki หรือสร้าง Data Base ได้ด้วย
+* มีความยืดหยุ่นสูง เนื่องจากมี features ที่หลากหลายทำให้รูปแบบในการใช้งานมีความหลากหลาย ยืดหยุ่น สามารถปรับแต่งได้ตามความต้องการของผู้ใช้งาน
+* การเชื่อมต่อกับแพล็ตฟอร์มอื่น Notion เชื่อมต่อกับ Productivity Software อื่นอีกหลายตัวไม่ว่าจะเป็น Slack, Invision, Github)
 
 
 
