@@ -2,7 +2,7 @@
 1.  วิชา Software Development Tools And Environments
 2.  กลุ่ม13
 
-#   คอนเท้น
+#   Contents
 1.  [Project Management Tools](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Management-Tools)
 2.  
 
@@ -11,7 +11,7 @@
 
 
 
-## Members
+## Team
 
 | Member                        | Github                                      |                  |
 | ----------------------------- | ------------------------------------------- | ---------------- |
