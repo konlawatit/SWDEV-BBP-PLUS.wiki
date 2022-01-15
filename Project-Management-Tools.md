@@ -118,14 +118,12 @@
 * `Teamwork` เป็นเหมือนฟีเจอร์ในการรวมทั้งทีมให้อยู่ในแพลตฟอร์มพื้นที่เดียวกัน มีประโยชน์ในการจัดการ Project ที่ต้องการจะแจ้งข่าวสาร ความคืบหน้า ทิศทางในอนาคตรวมถึง Roadmap ของแต่ละโปรเจกต์ หรือจะแบ่งเป็นแผนกแต่ละแผนกในบริษัทก็ได้เหมือนกัน
 * `SpreadSheets & Databases` สำหรับเก็บข้อมูลของตัวโปรเจค หรือ flow การทำงาน
 
-
-![](https://images.ctfassets.net/spoqsaf9291f/5mWycBzu7P7y0gk1xmosVK/c30ccc85174ebd422b60cb8854242da1/build-with-me-project.png)
-![](https://images.ctfassets.net/spoqsaf9291f/1NDwXQmZDsuMDEKdhSu8Iu/950417c7ce2c5266c04d5d8464de6814/table-view-databases.png)
-
 ### จุดเด่นของ Notion
 * มี features การทำงานที่หลากหลายไม่ได้ถูกออกแบบมาแค่เพื่อให้จดโน้ตเท่านั้น Notion ยังสามารถช่วยให้คุณจัดการ Task สร้าง Wiki หรือสร้าง Data Base ได้ด้วย
 * มีความยืดหยุ่นสูง เนื่องจากมี features ที่หลากหลายทำให้รูปแบบในการใช้งานมีความหลากหลาย ยืดหยุ่น สามารถปรับแต่งได้ตามความต้องการของผู้ใช้งาน
 * การเชื่อมต่อกับแพล็ตฟอร์มอื่น Notion เชื่อมต่อกับ Productivity Software อื่นอีกหลายตัวไม่ว่าจะเป็น Slack, Invision, Github)
 
+![](https://images.ctfassets.net/spoqsaf9291f/5mWycBzu7P7y0gk1xmosVK/c30ccc85174ebd422b60cb8854242da1/build-with-me-project.png)
+![](https://images.ctfassets.net/spoqsaf9291f/1NDwXQmZDsuMDEKdhSu8Iu/950417c7ce2c5266c04d5d8464de6814/table-view-databases.png)
 
 
