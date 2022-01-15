@@ -17,6 +17,8 @@
 # 4. Redmine
 ## ข้อมูล ... 
 # 5. Notion
-## ข้อมูล ... 
+![Notion](https://cdn-ssl-devio-img.classmethod.jp/wp-content/uploads/2020/05/eyecatch_notion-960x504.png)
+> Notion เป็นซอฟต์แวร์ที่ช่วยให้คนบริหารจัดการชีวิตส่วนตัวและช่วยให้ธุรกิจบริหารจัดการงาน ซึ่งจุดเด่นที่ทาง Notion พยายามที่จะโฆษณาคือมันเป็นทั้งเครื่องมือที่ช่วยทั้งเรื่องของ Notes, Tasks, Wikis และ Databases
+
 
 
