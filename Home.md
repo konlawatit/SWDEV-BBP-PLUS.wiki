@@ -1,6 +1,4 @@
-Welcome to the SWDEV-BBP-PLUS wiki!
-
-# ยินดีต้อนรับสำหรับวิกิ
+# Welcome to the SWDEV-BBP-PLUS wiki!
 1.  วิชา Software Development Tools And Environments
 2.  กลุ่ม13
 
