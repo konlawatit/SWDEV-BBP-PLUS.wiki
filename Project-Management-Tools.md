@@ -52,6 +52,15 @@
 | Apps and integrations | Automation |
 | Dependency management | Capacity planning |
 | Project archiving | Storage |
+| Domain verification & account capture | Session duration management (desktop) |
+| Project roles | Advanced permissions |
+| Admin insights | Sandbox |
+| Release tracks | Atlassian Access (SSO, SCIM, Active Directory Sync) |
+| Password policies | Encryption in transit & at rest |
+| Business continuity & disaster recovery | Mobile Device Management |
+| Audit logs | Anonymous access |
+| IP allowlisting | Data residency |
+
 ### จุดเด่นของ Jira
 * มีระบบในการติดตามปัญหาและสามารถติดตามโปรเจคที่มีการใช้ third-parties software’s
 * เหมาะกับผู้ใช้หลากหลายประเภท เช่น Developers, Project managers, Engineers และ ผู้ที่ไม่มีความรู้ด้าน Technical โดยจะมี Template ต่างๆให้เลืองใช้อย่างเหมาะสม
