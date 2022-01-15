@@ -3,7 +3,7 @@
 2.  กลุ่ม13
 
 #   คอนเท้น
-1.  [Collaboration Tool](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Collaboration-Tool)
+1.  [Project Management Tools](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Management-Tools)
 2.  
 
 
