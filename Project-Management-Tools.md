@@ -42,6 +42,16 @@
 </p>
 
 > Jira Software เป็นเครื่องมือจัดการ Project ที่จะคอยเข้ามาช่วยจัดการ Bug tracking, Issue tracking, Agile project management และรวมถึง Plan, Track, Release และทำ Report ได้
+### Jira Features
+| - | -  |
+| ------ | ------ |
+| Project and issue tracking | Scrum and kanban support |
+| Backlog prioritization and sprint planning | Flexible workflow |
+| Roadmaps | Agile reporting | 
+| Customizable workflows | Customizable workflows |
+| Apps and integrations | Automation |
+| Dependency management | Capacity planning |
+| Project archiving | Storage |
 ### จุดเด่นของ Jira
 * มีระบบในการติดตามปัญหาและสามารถติดตามโปรเจคที่มีการใช้ third-parties software’s
 * เหมาะกับผู้ใช้หลากหลายประเภท เช่น Developers, Project managers, Engineers และ ผู้ที่ไม่มีความรู้ด้าน Technical โดยจะมี Template ต่างๆให้เลืองใช้อย่างเหมาะสม
