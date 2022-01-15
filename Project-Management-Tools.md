@@ -75,6 +75,13 @@
 ![product roadmap](https://wac-cdn-2.atlassian.com/image/upload/f_auto,q_auto/dam/jcr:bf366bf2-c384-404f-9fb2-46c54d17fd3d/ss-product-roadmap.png?cdnVersion=167)
 
 # 3. Asana
+
+<p>
+  <img src="https://www.girlsallaround.com/wp-content/uploads/2020/03/Asana-for-nonprofits-twitter.png" alt="" width="400" />
+</p>
+
+> Asana คือ  แอปพลิเคชัน Project Management ที่ทีมสามารถทำงานร่วมกันได้อย่างง่ายดายภายใน Platform เดียว โดยที่สามารถสร้าง Task ออกมาเป็น Checklist ที่สมาชิกสามารถเช็คได้สะดวก พร้อมตรวจสอบความคืบหน้าของงาน ติดตาม Deadline ของแต่ละงานได้แบบเดือนต่อเดือนอย่างเป็นระบบระเบียบ
+
 # 4. Redmine
 ![redmine](https://upload.wikimedia.org/wikipedia/commons/8/80/Redmine_logo_v1.png)
 > Redmine เป็นเว็บแอพพลิเคชั่นสำหรับทำ Project Management พัฒนาโดยใช้ Ruby on Rails framework จุดเด่นอยู่ที่ความง่ายในการปรับแต่งการใช้งาน และเป็นซอฟต์แวร์โอเพนซอร์สใช้สัญญาอนุญาติแบบ GNU General Public License v2 (GPL)
