@@ -176,7 +176,7 @@ Due times—Specify the time something is due so you don’t miss a deadline, an
 * Harvest—A built-in timer so you can track time on any task without leaving Asana.
 
 ### จุดเด่น Asana 
-ที่เหมาะเป็นแพลตฟอร์มในการทำงานและบริหารทีมก็คือการที่เป็น All-in-one Platform ไม่ว่าจะเป็นในเรื่องของการจัดการโปรเจค การจัดการงานพร้อม Reporting การสื่อสารระหว่างทีม การควบคุมดูแลโปรเจค รวมไปถึง Integration ระหว่างแอปพลิเคชันต่างๆ
+เหมาะเป็นแพลตฟอร์มในการทำงานและบริหารทีมก็คือการที่เป็น All-in-one Platform ไม่ว่าจะเป็นในเรื่องของการจัดการโปรเจค การจัดการงานพร้อม Reporting การสื่อสารระหว่างทีม การควบคุมดูแลโปรเจค รวมไปถึง Integration ระหว่างแอปพลิเคชันต่างๆ
 
 * Asana แนะนำสำหรับ
 
