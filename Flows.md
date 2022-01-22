@@ -6,7 +6,7 @@
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934520600456724590/unknown.png" alt="" width="1000" height="150"/>
 
 ## UI Flow
-<img src="https://www.viewhotels.jp/ryogoku/wp-content/uploads/sites/9/2020/03/test-img.jpg" alt="" width="400" height="200"/>
+<img src="https://cdn.discordapp.com/attachments/931911326618488883/934524500521918565/unknown.png" alt="" width="1000" height="200"/>
 
 ## Acceptance Test
 | Case No. | Case Name | Input ประเภทของสินทรัพย์ที่ผ่อน ( บ้าน, รถ ) | Input ราคาสินทรัพย์ ( > 0 ) | Input เงินดาวน์ % ( 1-100 ) | Input จำนวนปีที่ผ่อน ( > 0 ) | Input ดอกเบี้ย % ( 1-100 ) | Expected Result |
