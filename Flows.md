@@ -50,8 +50,12 @@
 | 6 | เพิ่มรายการไม่สำเร็จ | ไม่ได้ใส่วันที่ | | ค่าเดินทาง | รายจ่าย | 200 | แสดงการแจ้งเดือนว่าไม่ได้ใส่วันที่ |
 
 ## Technical
-
+- ### Frontend
+    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934531136485474404/unknown.png" alt=""  height="450"/>
+- ### Backend
+    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934532257912352778/unknown.png" alt=""  height="450"/>
 ## Database
+<img src="https://cdn.discordapp.com/attachments/931911326618488883/934532420080898088/unknown.png" alt=""  height="450"/>
 
 ***
 # 3. Flow ดูรายการดอกเบี้ยของธนาคารต่างๆ
@@ -67,7 +71,11 @@
 | 1 | ดูรายการดอกเบี้ยสำเร็จ | กดเลือกธนาคารที่ต้องการดูข้อมูลรายการดอกเบี้ย | กดเลือกธนาคาร | ไปยังหน้าข้อมูลดอกเบี้ยของธนาคารที่ต้องการ |
 
 ## Technical
-
+- ### Frontend
+    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934531136485474404/unknown.png" alt=""  height="450"/>
+- ### Backend
+    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934532257912352778/unknown.png" alt=""  height="450"/>
 ## Database
+<img src="https://cdn.discordapp.com/attachments/931911326618488883/934532420080898088/unknown.png" alt=""  height="450"/>
 
 ***
