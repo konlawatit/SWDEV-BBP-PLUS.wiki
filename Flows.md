@@ -52,10 +52,10 @@
 ***
 # 3. Flow ดูรายการดอกเบี้ยของธนาคารต่างๆ
 ## User Flow
-<img src="https://www.viewhotels.jp/ryogoku/wp-content/uploads/sites/9/2020/03/test-img.jpg" alt="" width="400" height="200"/>
+<img src="https://cdn.discordapp.com/attachments/931911326618488883/934530536372863076/unknown.png" alt="" width="1000" height="200"/>
 
 ## UI Flow
-<img src="https://www.viewhotels.jp/ryogoku/wp-content/uploads/sites/9/2020/03/test-img.jpg" alt="" width="400" height="200"/>
+<img src="https://cdn.discordapp.com/attachments/931911326618488883/934529765229097081/unknown.png" alt="" width="650" height="200"/>
 
 ## Acceptance Test
 | Case No. | Case Name | Case Description | Input เลือกธนาคาร | Expected result |
