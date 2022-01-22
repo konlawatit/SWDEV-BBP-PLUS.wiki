@@ -27,6 +27,11 @@
 ## User Flow
 <img src="https://www.viewhotels.jp/ryogoku/wp-content/uploads/sites/9/2020/03/test-img.jpg" alt="" width="400" height="200"/>
 
+1. Click Tab รายรับ-รายจ่ายจากหน้า DashBoard จะเข้าไปสู่หน้าของกรอกเพิ่มข้อมูลรายรับ-รายจ่าย
+2. เมื่อเข้าสู่หน้ากรอกเพิ่มข้อมูลรายรับ-รายจ่าย จะทำการกดเพิ่มข้อมูลรายการายรับ-รายจ่าย
+3. จากนั้นทำการกรอกข้อมูลรายรับ-รายจ่ายและกดยืนยัน
+4. หน้ารายการรายรับ-รายจ่ายจะแสดงข้อมูลที่ทำการเพิ่ม
+
 ## UI Flow
 <img src="https://www.viewhotels.jp/ryogoku/wp-content/uploads/sites/9/2020/03/test-img.jpg" alt="" width="400" height="200"/>
 
