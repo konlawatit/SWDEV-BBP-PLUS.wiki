@@ -19,8 +19,12 @@
 
 
 ## Technical
-
+- ### Frontend
+    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934528704904822784/unknown.png" alt=""  height="450"/>
+- ### Backend
+    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934530051993637004/unknown.png" alt=""  height="450"/>
 ## Database
+<img src="https://cdn.discordapp.com/attachments/931911326618488883/934530469876338759/unknown.png" alt=""  height="450"/>
 
 ***
 # 2. Flow บันทึกข้อมูลรายรับ-รายจ่าย
