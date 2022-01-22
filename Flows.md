@@ -51,11 +51,11 @@
 
 ## Technical
 - ### Frontend
-    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934531136485474404/unknown.png" alt=""  height="450"/>
+    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934532799476662373/unknown.png" alt=""  height="450"/>
 - ### Backend
-    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934532257912352778/unknown.png" alt=""  height="450"/>
+    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934532984860721233/unknown.png" alt=""  height="450"/>
 ## Database
-<img src="https://cdn.discordapp.com/attachments/931911326618488883/934532420080898088/unknown.png" alt=""  height="450"/>
+<img src="https://cdn.discordapp.com/attachments/931911326618488883/934533121959944292/unknown.png" alt=""  height="450"/>
 
 ***
 # 3. Flow ดูรายการดอกเบี้ยของธนาคารต่างๆ
