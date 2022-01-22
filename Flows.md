@@ -45,6 +45,9 @@
 <img src="https://www.viewhotels.jp/ryogoku/wp-content/uploads/sites/9/2020/03/test-img.jpg" alt="" width="400" height="200"/>
 
 ## Acceptance Test
+| Case No. | Case Name | Case Description | Input เลือกธนาคาร | Expected result |
+| ------ | ------ | ------ | ------ | ------ |
+| 1 | ดูรายการดอกเบี้ยสำเร็จ | กดเลือกธนาคารที่ต้องการดูข้อมูลรายการดอกเบี้ย | กดเลือกธนาคาร | ไปยังหน้าข้อมูลดอกเบี้ยของธนาคารที่ต้องการ |
 
 ## Technical
 
