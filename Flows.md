@@ -34,7 +34,7 @@
 ***
 # 2. Flow บันทึกข้อมูลรายรับ-รายจ่าย
 ## User Flow
-<img src="https://www.viewhotels.jp/ryogoku/wp-content/uploads/sites/9/2020/03/test-img.jpg" alt="" width="400" height="200"/>
+<img src="https://media.discordapp.net/attachments/702461667946135562/934689308554711100/unknown.png?width=1440&height=189" alt="" width="943" height="123"/>
 
 1. Click Tab รายรับ-รายจ่ายจากหน้า DashBoard จะเข้าไปสู่หน้าของกรอกเพิ่มข้อมูลรายรับ-รายจ่าย
 2. เมื่อเข้าสู่หน้ากรอกเพิ่มข้อมูลรายรับ-รายจ่าย จะทำการกดเพิ่มข้อมูลรายการายรับ-รายจ่าย
