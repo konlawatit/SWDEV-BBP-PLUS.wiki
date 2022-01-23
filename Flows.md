@@ -37,7 +37,7 @@
 4. หน้ารายการรายรับ-รายจ่ายจะแสดงข้อมูลที่ทำการเพิ่ม
 
 ## UI Flow
-<img src="https://www.viewhotels.jp/ryogoku/wp-content/uploads/sites/9/2020/03/test-img.jpg" alt="" width="400" height="200"/>
+<img src="https://media.discordapp.net/attachments/931911326618488883/934530084319158282/bandicam_2022-01-23_02-28-02-961.jpg" alt="" width="943" height="235"/>
 
 ## Acceptance Test
 | Case No. | Case Name | Case Description | Input วัน/เดือน/ปี | Input ชื่อรายการ | Input ประเภทรายการ(รายรับ, รายจ่าย) | Input จำนวนเงิน( > 0 ) | Expected Result|
