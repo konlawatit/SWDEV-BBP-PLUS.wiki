@@ -5,6 +5,11 @@
 ## User Flow
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934503147890696212/unknown.png" alt="" width="1000" height="150"/>
 
+1. Click Tab รายการผ่อนจากหน้า DashBoard จะเข้าไปสู่หน้าของรายการผ่อน
+2. กดเพิ่มรายการผ่อนจากหน้ารายการผ่อนไปยังหน้ากรอกรายละเอียดหารผ่อน
+3. จากนั้นทำการกรอกข้อการผ่อนและยืนยัน
+4. หน้ารายการผ่อนแสดงข้อมูลการผ่อนที่มีอยู่และข้อมูลการผ่อนที่เพิ่มเข้าไป
+
 ## UI Flow
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934524500521918565/unknown.png" alt="" width="1000" height="200"/>
 
@@ -61,6 +66,9 @@
 # 3. Flow ดูรายการดอกเบี้ยของธนาคารต่างๆ
 ## User Flow
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934530536372863076/unknown.png" alt="" width="1000" height="200"/>
+
+
+
 
 ## UI Flow
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934529765229097081/unknown.png" alt="" width="650" height="200"/>
