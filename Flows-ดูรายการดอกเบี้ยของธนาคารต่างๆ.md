@@ -1,4 +1,3 @@
-# Flow ดูรายการดอกเบี้ยของธนาคารต่างๆ
 ## User Flow
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934530536372863076/unknown.png" alt="" width="1000" height="200"/>
 
