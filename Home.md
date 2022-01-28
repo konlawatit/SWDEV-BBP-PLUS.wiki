@@ -2,9 +2,9 @@
 *  วิชา Software Development Tools And Environments
 
 #   Contents
-1.  [Project Management Tools](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Management-Tools) --> (Task 1)
-2.  [Flows](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flows) --> (Task 2)
-3. [Commit Meassage and Branching Strategy + แก้Flow](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Commit-Message--and-Branching-Strategy) --> (Task 3)
+1.  [Task 1](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Management-Tools) Project Management Tools
+2.  [Task 2](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flows) Flows
+3.  [Task3](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Commit-Message--and-Branching-Strategy) Commit Meassage and Branching Strategy + แก้Flow
 
 
 
