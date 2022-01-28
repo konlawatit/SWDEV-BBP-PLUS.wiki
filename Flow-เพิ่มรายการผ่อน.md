@@ -31,7 +31,17 @@
 ## Technical
 - ### Frontend
     <img src="https://cdn.discordapp.com/attachments/931911326618488883/934528704904822784/unknown.png" alt=""  height="800"/>
+
+ 1. `Design UI` ออกแบบหน้ารายการผ่อน และหน้ากรอกข้อมูลการผ่อน ด้วยการใช้ Figma
+ 2. `Develop` จะใช้ NextJS และความรู้ Javascript, CSS ในการสร้างหน้า Pages และ Compoents โดยมีการดึงข้อมูลจาก Backend ผ่าน Axios 
+ 3. `Test` ทดสอบการทำงานจาก Acceptance Tests
+ 4. `Deploy` การ Deploy จะใช้ Docker ในการให้หน้ารายการผ่อน และหน้ากรอกข้อมูลการผ่อน ทำงานบน AWS
 - ### Backend
     <img src="https://cdn.discordapp.com/attachments/931911326618488883/934530051993637004/unknown.png" alt=""  height="450"/>
+
+ 1. `Design API` ออกแบบ API ในการจัดการข้อมูลของ รายการผ่อน ตามหลัก CRUD คือ Create, Read, Update, Delete และ มีการกำหนด Endpoint, รูปแบบการ Request โดยกำหนด API Method GET, POST, PUT, DELETE  และรูปแบบการ Response ในรูปแบบของ JSON  ของ API ในการทำ Request
+ 2. `Develop` จะใช้ NodeJS ในการสร้างและการทำงานของ API
+ 3. `Test` ทดสอบการ Request และ Response ของ API ว่าเป็นไปอย่างที่ออกแบบหรือไม่
+ 4. `Deploy` การ Deploy จะใช้ Docker ให้ API ทำงานบน AWS
 ## Database
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934530469876338759/unknown.png" alt=""  height="450"/>
