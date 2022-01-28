@@ -1,1 +1,2 @@
-# Commit Message and Branching Strategy
+# Test
+test
