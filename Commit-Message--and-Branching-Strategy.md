@@ -1,2 +1,5 @@
-# Test
-test
+* [Flow 1 เพิ่มรายการผ่อน](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flow-เพิ่มรายการผ่อน)
+* [Flow 2 บันทึกข้อมูลรายรับ รายจ่าย](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flow-บันทึกข้อมูลรายรับ-รายจ่าย)
+* [Flow 3 ดูรายการดอกเบี้ยของธนาคารต่างๆ](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flows-ดูรายการดอกเบี้ยของธนาคารต่างๆ)
+* [Commit Message](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Commit-Message)
+* [Branching Strategy](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Branching-Strategy) 
