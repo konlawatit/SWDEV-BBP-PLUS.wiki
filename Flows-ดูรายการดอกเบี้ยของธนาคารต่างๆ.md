@@ -16,7 +16,7 @@
 
 ## Technical
 - ### Frontend
-    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934531136485474404/unknown.png" alt=""  height="450"/>
+    <img src="https://cdn.discordapp.com/attachments/931911326618488883/934531136485474404/unknown.png" alt=""  height="800"/>
 - ### Backend
     <img src="https://cdn.discordapp.com/attachments/931911326618488883/934532257912352778/unknown.png" alt=""  height="450"/>
 ## Database
