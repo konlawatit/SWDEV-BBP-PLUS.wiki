@@ -1,1 +1,12 @@
-# [Home](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki)
+* ### [Home](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki)
+##  Assignment
+* [Task 1](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Management-Tools) Project Management Tools
+* [Task 2](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flows) Flows 
+  * [Flow 1 เพิ่มรายการผ่อน](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flow-เพิ่มรายการผ่อน)
+  * [Flow 2 บันทึกข้อมูลรายรับ รายจ่าย](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flow-บันทึกข้อมูลรายรับ-รายจ่าย)
+  * [Flow 3 ดูรายการดอกเบี้ยของธนาคารต่างๆ](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flows-ดูรายการดอกเบี้ยของธนาคารต่างๆ)
+* [Task 3](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Commit-Message--and-Branching-Strategy) Commit Meassage and Branching Strategy
+  * [Commit Message](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Commit-Message)
+  * [Branching Strategy](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Branching-Strategy) 
+
+
