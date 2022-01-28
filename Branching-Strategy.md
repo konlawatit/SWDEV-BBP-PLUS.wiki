@@ -17,8 +17,9 @@
 
 ## หลักการทำงาน
 - ทำงานตามกรอบของ Branch ย่อยแต่ละ feature อาจมีการสร้าง temporary branch แยกเพิ่มและลบทิ้งเมื่อ merge แล้ว
-- สอดคล้องกับ Commit message เช่น `[UI]...` ใน `features/login` ทีมก็จะเข้าใจตรงกันว่าทำ ... เกี่ยวกับ UI ในส่วนของ login feature 
--  1.ทำใน features/name-of-feature  เสร็จ 1 featureเปิด Pull Request เพื่อ merge เข้าสู่ develop 
-  2.เมื่อทดสอบใน develop มีความเสถียรสมบูรณ์แล้ว เปิด Pull Request เพื่อ merge เข้าสู่ main
-  3.ตัว Code ที่สมบูรณ์ก็จะอยู่ใน main branch
-  4.แต่ละ Pull Request จะต้องให้คนในทีมอย่างน้อย 3 คน Review เมื่อตกลงร่วมกันแล้วถึง merge
+- สอดคล้องกับ Commit message เช่น `[UI]...` ใน `features/login` ทีมก็จะเข้าใจตรงกันว่าทำ ... เกี่ยวกับ UI ในส่วนของ login feature
+- ขั้นตอนการทำงาน
+    - ทำใน features/name-of-feature  เสร็จ 1 featureเปิด Pull Request เพื่อ merge เข้าสู่ develop
+    - เมื่อทดสอบใน develop มีความเสถียรสมบูรณ์แล้ว เปิด Pull Request เพื่อ merge เข้าสู่ main
+    - ตัว Code ที่สมบูรณ์ก็จะอยู่ใน main branch
+    - แต่ละ Pull Request จะต้องให้คนในทีมอย่างน้อย 3 คน Review เมื่อตกลงร่วมกันแล้วถึง merge
