@@ -1,4 +1,3 @@
-# 1. Flow เพิ่มรายการผ่อน
 ## User Flow
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934503147890696212/unknown.png" alt="" width="1000" height="150"/>
 
