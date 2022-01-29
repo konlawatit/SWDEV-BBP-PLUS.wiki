@@ -15,6 +15,7 @@
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934529765229097081/unknown.png" alt="" width="650" height="200"/>
 
 ## Acceptance Test
+[Aceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit#gid=403731769)
 | Case No. | Case Name | Case Description | Input เลือกธนาคาร | Expected result |
 | ------ | ------ | ------ | ------ | ------ |
 | 1 | ดูรายการดอกเบี้ยสำเร็จ | กดเลือกธนาคาร SCB เพื่อดูข้อมูลรายการดอกเบี้ย | SCB | ไปยังหน้าข้อมูลดอกเบี้ย และโปรโมชั่นของธนาคารไทยพาณิชย์ |
