@@ -20,6 +20,7 @@
 <img src="https://media.discordapp.net/attachments/931911326618488883/934530084319158282/bandicam_2022-01-23_02-28-02-961.jpg" alt="" width="943" height="235"/>
 
 ## Acceptance Test
+[Aceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit#gid=952614618)
 | Case No. | Case Name | Case Description | Input วัน/เดือน/ปี | Input ชื่อรายการ | Input ประเภทรายการ(รายรับ, รายจ่าย) | Input จำนวนเงิน( > 0 ) | Expected Result|
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------- |
 | 1 | เพิ่มรายการสำเร็จ | เพิ่มรายการค่าอาหารกลางวัน ที่เป็นรายจ่ายสำเร็จ | 01/01/2022 | ค่าอาหารกลางวัน | รายจ่าย | 100 | แสดงผลรายละเอียดการเพิ่มข้อมูลรายรับ-รายจ่ายที่ได้ทำการเพิ่มเข้ามา |
