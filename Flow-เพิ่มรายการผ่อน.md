@@ -20,7 +20,7 @@
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934524500521918565/unknown.png" alt="" width="1000" height="200"/>
 
 ## Acceptance Test
-[Aceptance Tests] (https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit?usp=sharing)
+[Aceptance Tests](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit?usp=sharing)
 | Case No. | Case Description | Case Name | Input ประเภทของสินทรัพย์ที่ผ่อน ( บ้าน, รถ ) | Input ราคาสินทรัพย์ ( > 0 ) | Input เงินดาวน์ % ( 1-100 ) | Input จำนวนปีที่ผ่อน ( > 0 ) | Input ดอกเบี้ย % ( 1-100 ) | Expected Result |
 | ------ | -------- | ------ | ------ | ------ | ------ | ------ | ------ | ------- |
 | 1 | เพิ่มรายการผ่อนสำเร็จ | เพิ่มรายการผ่อนประเภทบ้านสำเร็จ | บ้าน | 1,200,000 | 30 | 6 | 2.8 | แสดงผลรายละเอียดของรายการผ่อนที่เพิ่งเพิ่มเข้า |
