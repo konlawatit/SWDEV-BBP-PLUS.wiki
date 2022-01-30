@@ -9,15 +9,18 @@
 โดยจะประกอบไปด้วย 3 หน้า ดังนี้
 ##  Dashboard Page
  * เป็นหน้าหลักของแอพพลิเคชั่นที่จะแแสดงข้อมูลของ รายการผ่อน, ข้อมูลรายรับรายจ่าย และรายการข้อมูลดอกเบี้ยของธนาคารต่างๆ และมี Navigation Bar ในการไปหน้าต่างๆ คือ หน้ารายการผ่อน, หน้ารายรับรายจ่าย และหน้ารายการดอกเบี้ย โดยสามารถ Click Tab จาก Navigation Bar เพื่อเข้าไปสู่หน้าที่ต้องการ
+<img src="https://cdn.discordapp.com/attachments/936914602225172501/937250836172640326/Dashboard.jpg" alt="" width="640" height="360"/>
 
-##  หน้ารายกายผ่อน
+##  หน้ารายการผ่อน
  * ภายในหน้ารายการผ่อนจะเป็นหน้าที่มีข้อมูลรายละเอียดการผ่อนที่เคยบันทึกไว้อย่างเช่น ข้อมูลรายการผ่อนรถ และจะมีปุ่มกดเพิ่มรายการผ่อนจากหน้ารายการผ่อนไปยังหน้ากรอกรายละเอียดการผ่อน เพื่อเพิ่มข้อมูลการผ่อน
+<img src="https://cdn.discordapp.com/attachments/936914602225172501/937250836998930433/6ed65a103d62ef63.jpg" alt="" width="640" height="360"/>
 
 ##  หน้ากรอกข้อมูลการผ่อน
  * เป็นหน้าที่มีฟอร์มให้กรอกเพื่อต้องการข้อมูลของรายการผ่อนใหม่ที่จะบันทึกเข้ามา และโดยจะมีปุ่มยืนยันข้อมูลเพื่อทำการยืนยันในการบันทึกข้อมูล
+<img src="https://cdn.discordapp.com/attachments/936914602225172501/937250836520792064/a1e4eecc06c4b8d3.jpg" alt="" width="640" height="360"/>
 
 ## UI Flow
-<img src="https://cdn.discordapp.com/attachments/931911326618488883/934524500521918565/unknown.png" alt="" width="1000" height="200"/>
+<img src="https://cdn.discordapp.com/attachments/936914602225172501/937257352585961532/unknown.png" alt="" width="1200" height="239"/>
 
 ## Acceptance Test
 [Aceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit?usp=sharing)
