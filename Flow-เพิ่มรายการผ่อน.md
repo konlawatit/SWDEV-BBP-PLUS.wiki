@@ -20,7 +20,7 @@
 <img src="https://cdn.discordapp.com/attachments/936914602225172501/937250836520792064/a1e4eecc06c4b8d3.jpg" alt="" width="640" height="360"/>
 
 ## UI Flow
-<img src="https://cdn.discordapp.com/attachments/936914602225172501/937257352585961532/unknown.png" alt="" width="1200" height="239"/>
+<img src="https://cdn.discordapp.com/attachments/936914602225172501/937257352585961532/unknown.png" alt="" width="800" height="158.95"/>
 
 ## Acceptance Test
 [Aceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit?usp=sharing)
