@@ -17,7 +17,7 @@
 *  เป็นหน้าที่มีให้เลือกที่จะบันทึกข้อมูลรายรับหรือรายจ่าย โดยจะเป็นฟอร์มให้กรอกข้อมูล และจะมีปุ่มยืนยันข้อมูลเพื่อทำการยืนยันในการบันทึกข้อมูล
 
 ## UI Flow
-<img src="https://media.discordapp.net/attachments/931911326618488883/934530084319158282/bandicam_2022-01-23_02-28-02-961.jpg" alt="" width="943" height="235"/>
+<img src="https://cdn.discordapp.com/attachments/936914602225172501/937257281505079316/unknown.png" alt="" width="1881" height="374"/>
 
 ## Acceptance Test
 [Aceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit#gid=952614618)
