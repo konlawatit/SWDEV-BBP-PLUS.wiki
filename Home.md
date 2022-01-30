@@ -5,7 +5,7 @@
 1.  [Task 1](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Management-Tools) Project Management Tools
 2.  [Task 2](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flows) Flows
 3.  [Task 3](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Commit-Message--and-Branching-Strategy) Commit Meassage and Branching Strategy + แก้Flow
-3.  Task 4  SOON
+3.  Task 4  (SOON)
 
 
 
