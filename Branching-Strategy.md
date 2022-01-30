@@ -21,5 +21,5 @@
 - ขั้นตอนการทำงาน
     - ทำใน `features/name-of-feature`  เสร็จ 1 featureเปิด `Pull Request` เพื่อ merge เข้าสู่ `develop`
     - เมื่อทดสอบใน `develop` มีความเสถียรสมบูรณ์แล้ว เปิด `Pull Request` เพื่อ merge เข้าสู่ `main`
-    - ตัว Code ที่สมบูรณ์ก็จะอยู่ใน main branch
+    - ตัว Code ที่สมบูรณ์ก็จะอยู่ใน `main branch`
     - แต่ละ `Pull Request` จะต้องให้คนในทีมอย่างน้อย 3 คน Review เมื่อตกลงร่วมกันแล้วถึง `merge`
