@@ -16,7 +16,7 @@
 *  แสดงข้อมูลรายละเอียดของดอกเบี้ยต่างๆที่มีอยู่ของธนาคารนั้นๆตามที่ผู้ใช้งานได้เลือก
 
 ## UI Flow
-<img src="https://cdn.discordapp.com/attachments/931911326618488883/934529765229097081/unknown.png" alt="" width="650" height="200"/>
+<img src="https://cdn.discordapp.com/attachments/936914602225172501/937257464494194718/unknown.png" alt="" width="1000" height="200"/>
 
 ## Acceptance Test
 [Aceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit#gid=403731769)
