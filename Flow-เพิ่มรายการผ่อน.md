@@ -23,7 +23,7 @@
 <img src="https://cdn.discordapp.com/attachments/936914602225172501/937257352585961532/unknown.png" alt=""/>
 
 ## Acceptance Test
-[Aceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit?usp=sharing)
+[Acceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit?usp=sharing)
 
 | Case No. | Case Description | Case Name | Input ชื่อรายการ | Input ประเภทของสินทรัพย์ที่ผ่อน ( บ้าน, รถ ) | Input ราคาสินทรัพย์ ( > 0 ) | Input เงินดาวน์ % ( 1-100 ) | Input จำนวนปีที่ผ่อน ( > 0 ) | Input ดอกเบี้ย % ( 1-100 ) | Expected Result |
 | ------ | -------- | ------ | ------ | ------ | ------ | ------ | ------ | ------- | ------- |
