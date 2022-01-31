@@ -24,7 +24,7 @@
 <img src="https://cdn.discordapp.com/attachments/936914602225172501/937257281505079316/unknown.png" alt="" />
 
 ## Acceptance Test
-[Aceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit#gid=952614618)
+[Acceptance Tests Link](https://docs.google.com/spreadsheets/d/1QAiOGJUl67q9giR7Mqzv42AXN6wt5dhEhMbgH5-aGP4/edit#gid=952614618)
 | Case No. | Case Name | Case Description | Input วัน/เดือน/ปี | Input ชื่อรายการ | Input ประเภทรายการ(รายรับ, รายจ่าย) | Input จำนวนเงิน( > 0 ) | Expected Result|
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------- |
 | 1 | เพิ่มรายการสำเร็จ | เพิ่มรายการค่าอาหารกลางวัน ที่เป็นรายจ่ายสำเร็จ | 01/01/2022 | ค่าอาหารกลางวัน | รายจ่าย | 100 | แสดงผลรายละเอียดการเพิ่มข้อมูลรายรับ-รายจ่ายที่ได้ทำการเพิ่มเข้ามา |
