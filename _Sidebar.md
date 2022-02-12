@@ -9,6 +9,6 @@
   * [Commit Message](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Commit-Message)
   * [Branching Strategy](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Branching-Strategy) 
 
-* [Task 4](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flow-บันทึกข้อมูลรายรับ-รายจ่าย) Killer Feature
+* [Task 4](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-4) Killer Feature
 
 
