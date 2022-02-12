@@ -11,4 +11,4 @@
 * [Demo and Review](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Demo-and-Review) soon
 
 ### Coding with Team
-* [Coding with Team](soon) soon
+* [Coding with Team](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Coding-with-Team) soon
