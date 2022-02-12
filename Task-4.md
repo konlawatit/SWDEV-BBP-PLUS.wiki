@@ -8,7 +8,7 @@
 * [Deployment](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Deployment) soon
 
 ### Demo and Review
-* [Demo and Review](soon) soon
+* [Demo and Review](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Demo-and-Review) soon
 
 ### Coding with Team
 * [Coding with Team](soon) soon
