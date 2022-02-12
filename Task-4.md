@@ -1,1 +1,14 @@
-[Killer Feature](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flow-บันทึกข้อมูลรายรับ-รายจ่าย)
+### Killer Feature
+* [บันทึกข้อมูลรายรับ-รายจ่าย](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flow-บันทึกข้อมูลรายรับ-รายจ่าย)
+
+### List of tasks
+* [List of tasks(Frontend, Backend, Database)](soon) soon
+
+### Deployment on target server
+* [Deployment](soon) soon
+
+### Demo and Review
+* [Demo and Review](soon) soon
+
+### Coding with Team
+* [Coding with Team](soon) soon
