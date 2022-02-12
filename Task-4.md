@@ -5,7 +5,7 @@
 * [List of tasks(Frontend, Backend, Database)](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/List-of-Tasks) soon
 
 ### Deployment on target server
-* [Deployment](soon) soon
+* [Deployment](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Deployment) soon
 
 ### Demo and Review
 * [Demo and Review](soon) soon
