@@ -1,8 +1,8 @@
 ### Killer Feature
 * [บันทึกข้อมูลรายรับ-รายจ่าย](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flow-บันทึกข้อมูลรายรับ-รายจ่าย)
 
-### List of tasks
-* [List of tasks(Frontend, Backend, Database)](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/List-of-Tasks) soon
+### List of Tasks
+* [List of Tasks](https://trello.com/b/Z4pjAN3a/se-devtools-project) soon
 
 ### Deployment on target server
 * [Deployment](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Deployment) soon
