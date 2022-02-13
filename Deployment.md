@@ -18,23 +18,24 @@ DigitalOcean คือผู้ให้บริการ Cloud server ระ�
 
 ## ขั้นตอนในการ Deploy
 1. ทำการสร้าง DigitalOcean Application
-<img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-8.png" width="20%">
+## <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-8.png" width="20%">
 
 2. ทำการเชื่อมต่อกับ Repository ใน GitHub โดยใน repository คือระบบงานที่จะทำการ deploy ไปยัง DigitalOcean App Platform ดังนั้นต้องทำการ push code ของระบบไปยัง GitHub ก่อน และเลือก Repository ที่ต้องการใช้งาน
 <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-9.png" width="30%">
+ 
 
-<img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-10.png" width="30%">
+## <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-10.png" width="30%">
 
 3. ทำการเลือก Region และ Branch ที่ต้องการ deploy มีเพียง 3 ประเทศเท่านั้น ที่สำคัญเราสามารถเลือกได้ว่า จะให้ auto-deploy เมื่อ code เปลี่ยนแปลงหรือไม่อีกด้วย จากนั้นจะตรวจสอบเจอว่า เป็น Application แบบไหน รวมทั้งสามารถเลือก Database ได้อีกด้วย
 <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-11.png" width="30%">
 
-<img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-12.png" width="30%">
+## <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-12.png" width="30%">
 
 4. เลือก Plan สำหรับ server
-<img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-15-768x487.png" width="30%">
+## <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-15-768x487.png" width="30%">
 
 
 5. ทำการ deploy ระบบงาน
 <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-14-768x326.png" width="30%">
 
-<img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-13-768x247.png" width="30%">
+## <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-13-768x247.png" width="30%">
