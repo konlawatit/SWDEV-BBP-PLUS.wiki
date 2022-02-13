@@ -51,5 +51,9 @@
 
 ![https://lh3.googleusercontent.com/-qHIeubNSp2c/VoteK1xduiI/AAAAAAAAWX8/ZWBWBXAQdS0/s640-Ic42/Screen%252520Shot%2525202016-01-05%252520at%25252012.56.24.png](https://lh3.googleusercontent.com/-qHIeubNSp2c/VoteK1xduiI/AAAAAAAAWX8/ZWBWBXAQdS0/s640-Ic42/Screen%252520Shot%2525202016-01-05%252520at%25252012.56.24.png)
 
+3. เขียนว่าเราแก้อะไรไปแล้วบ้างหลังจากนั้นเจ้าของงานจะตอบกลับมาหากมีการแก้ไข หรือไม่ก็ Merge ของเราไปเลยถ้างานดีแล้ว
+
+![https://miro.medium.com/max/1400/0*QYC0oBWY_GCFrvhS.png](https://miro.medium.com/max/1400/0*QYC0oBWY_GCFrvhS.png)
+
 
 
