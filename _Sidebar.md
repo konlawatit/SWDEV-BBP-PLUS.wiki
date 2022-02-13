@@ -10,7 +10,7 @@
   * [Branching Strategy](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Branching-Strategy) 
 
 * [Task 4](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-4) Killer Feature
-  * [List of tasks](https://trello.com/b/Z4pjAN3a/se-devtools-project)
+  * [List of tasks](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/List-of-Tasks)
   * [Deployment on target server](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Deployment)
   * [Demo and Review](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Demo-and-Review)
   * [Coding with Team](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Coding-with-Team)
