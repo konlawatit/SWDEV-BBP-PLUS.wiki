@@ -2,7 +2,7 @@
 * [บันทึกข้อมูลรายรับ-รายจ่าย](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flow-บันทึกข้อมูลรายรับ-รายจ่าย)
 
 ### List of Tasks
-* [List of Tasks](https://trello.com/b/Z4pjAN3a/se-devtools-project)
+* [List of Tasks](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/List-of-Tasks)
 
 ### Deployment on target server
 * [Deployment](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Deployment)
