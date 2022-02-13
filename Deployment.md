@@ -32,10 +32,10 @@ DigitalOcean คือผู้ให้บริการ Cloud server ระ�
 ## <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-12.png" width="30%">
 
 4. เลือก Plan สำหรับ server
-## <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-15-768x487.png" width="30%">
+## <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-15-768x487.png" width="50%">
 
 
 5. ทำการ deploy ระบบงาน
-<img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-14-768x326.png" width="30%">
+<img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-14-768x326.png" width="50%">
 
-## <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-13-768x247.png" width="30%">
+## <img src="https://www.somkiat.cc/wp-content/uploads/2020/11/image-13-768x247.png" width="50%">
