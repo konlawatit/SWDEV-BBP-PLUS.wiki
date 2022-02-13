@@ -11,6 +11,7 @@
    * สร้าง component กราฟรายรับรายจ่ายรายเดือน
    * เพิ่มการ validate form ในส่วนของ frontend
    * สร้าง component form กรอกข้อมูลรายรับรายจ่าย
+   * สร้าง component navbar ที่ใช้สำหรับ link ไปหน้าต่างๆ
 * Backend
    * ดึงข้อมูลรายรับรายจ่ายที่เก็บไว้ใน database มาได้
    * เก็บข้อมูลผู้ใช้งานจาก email เข้า database
@@ -20,9 +21,6 @@
 * Database
    * ออกแบบ schema และ collection ที่จะใช้ในหน้ารายรับ-รายจ่าย
    * connect database กับตัว website อย่างง่าย
-สร้าง component navbar ที่ใช้สำหรับ link ไปหน้าต่างๆ
-* Backend
-* Database
 
 ### Deployment on target server
 * [Deployment](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Deployment)
