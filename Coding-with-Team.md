@@ -47,7 +47,7 @@
 
 ![https://lh3.googleusercontent.com/-TB9fgNxE0uY/VoteKYXrZ0I/AAAAAAAAWX8/1sQOaIcQP7g/s640-Ic42/Screen%252520Shot%2525202016-01-05%252520at%25252012.53.10.png](https://lh3.googleusercontent.com/-TB9fgNxE0uY/VoteKYXrZ0I/AAAAAAAAWX8/1sQOaIcQP7g/s640-Ic42/Screen%252520Shot%2525202016-01-05%252520at%25252012.53.10.png)
 
-2. เมื่อกด pull request แล้ว GitHub จะให้เราเลือกว่าต้องการ Merge โค้ดจาก repository และ branch ไปยัง repository และ branch
+2. เมื่อกด pull request แล้ว GitHub จะให้เราเลือกว่าต้องการ Merge โค้ดจาก repository และ branch ไปยัง repository และ branchของโปรเจคเรา
 
 ![https://lh3.googleusercontent.com/-qHIeubNSp2c/VoteK1xduiI/AAAAAAAAWX8/ZWBWBXAQdS0/s640-Ic42/Screen%252520Shot%2525202016-01-05%252520at%25252012.56.24.png](https://lh3.googleusercontent.com/-qHIeubNSp2c/VoteK1xduiI/AAAAAAAAWX8/ZWBWBXAQdS0/s640-Ic42/Screen%252520Shot%2525202016-01-05%252520at%25252012.56.24.png)
 
