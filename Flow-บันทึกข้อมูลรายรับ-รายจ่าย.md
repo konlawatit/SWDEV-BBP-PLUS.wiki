@@ -41,13 +41,13 @@
  1. `Design UI` ออกแบบหน้ารายรับ-รายจ่าย และหน้ากรอกข้อมูล ด้วยการใช้ Figma
  2. `Develop` จะใช้ NextJS และความรู้ Javascript, CSS ในการสร้างหน้า Pages และ Compoents โดยมีการดึงข้อมูลจาก Backend ผ่าน Axios 
  3. `Test` ทดสอบการทำงานจาก Acceptance Tests
- 4. `Deploy` การ Deploy จะใช้ Docker ในการให้หน้ารายรับ-รายจ่าย และหน้ากรอกข้อมูล ทำงานบน AWS
+ 4. `Deploy` การ Deploy จะใช้ Docker ในการให้หน้ารายรับ-รายจ่าย และหน้ากรอกข้อมูล ทำงานบน Heroku
 - ### Backend
     <img src="https://cdn.discordapp.com/attachments/936914602225172501/944963704238272552/unknown.png" />
 
  1. `Design API` ออกแบบ API ในการจัดการข้อมูลของ รายรับ-รายจ่าย ตามหลัก CRUD คือ Create, Read, Update, Delete และ มีการกำหนด Endpoint, รูปแบบการ Request โดยกำหนด API Method GET, POST, PUT, DELETE  และรูปแบบการ Response ในรูปแบบของ JSON  ของ API ในการทำ Request
  2. `Develop` จะใช้ NodeJS ในการสร้างและการทำงานของ API
  3. `Test` ทดสอบการ Request และ Response ของ API ว่าเป็นไปอย่างที่ออกแบบหรือไม่
- 4. `Deploy` การ Deploy จะใช้ Docker ให้ API ทำงานบน AWS
+ 4. `Deploy` การ Deploy จะใช้ Heroku
 ## Database
 <img src="https://cdn.discordapp.com/attachments/931911326618488883/934533121959944292/unknown.png" alt=""  height="450"/>
