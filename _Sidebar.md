@@ -15,7 +15,7 @@
   * [Deployment on target server](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Deployment)
   * [Demo and Review](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Demo-and-Review)
   * [Coding with Team](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Coding-with-Team)
-* [Task 5](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Structure-&-Testing-Strategies-and-Tools-Libs-Frameworks) Project Structure & Testing Strategies and Tools Libs Frameworks
+* [Task 5](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-5) Project Structure & Testing Strategies
   * [Project Structure](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Structure)
   * [Testing Strategies and Tools](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/List-of-Tasks)
 
