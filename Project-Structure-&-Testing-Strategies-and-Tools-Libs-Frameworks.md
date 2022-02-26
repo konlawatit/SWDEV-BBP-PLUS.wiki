@@ -5,11 +5,11 @@
 ### Testing Strategies
 - [x] Unit test
 
-* Integration Testing
+  * Integration Testing
 
 
 - [x] Component Testing
-* Contract test
+  * Contract test
 
 
 - [x] End-to-End Testing
