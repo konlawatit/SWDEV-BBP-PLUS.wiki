@@ -17,5 +17,22 @@
   * [Coding with Team](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Coding-with-Team)
 * [Task 5](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-5) Project Structure & Testing Strategies
   * [Project Structure](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Structure)
-  * [Testing Strategies and Tools](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/List-of-Tasks)
+  * Testing Strategies
+    - [x] Unit test
+        * Integration Testing
+
+
+    - [x] Component Testing
+        * Contract test
+
+
+    - [x] End-to-End Testing
+
+  * Testing for your project
+      * Frontend
+      * Backend
+
+  * Result
+      * Test result
+      * Code/test coverage
 
