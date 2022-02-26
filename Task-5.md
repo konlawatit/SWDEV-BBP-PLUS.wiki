@@ -1,7 +1,7 @@
 # List Of Tasks
 
 ### Project structure
-* Front and Back
+* [Front and Back](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Structure)
 * Responsibility
 
 ### Testing Strategies
