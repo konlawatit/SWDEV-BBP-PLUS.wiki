@@ -3,4 +3,13 @@
 * soon
 
 ### Testing Strategies and Tools / Libs / Frameworks
-* soon
+###   Tools ที่ใช้
+* Unit Testing
+
+* Integration Testing
+
+
+* Component Testing
+
+
+* End-to-End Testing
