@@ -1,6 +1,6 @@
 ### Project structure
-* soon
-* soon
+* Front and Back
+* Responsibility
 
 ### Testing Strategies
 - [x] Unit test
