@@ -6,7 +6,7 @@
 2.  [Task 2](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flows) Flows
 3.  [Task 3](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Commit-Message--and-Branching-Strategy) Commit Meassage and Branching Strategy + แก้Flow
 3.  [Task 4](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-4) Killer Feature
-4.  [Task 5] (soon) Project Structure & Testing Strategies and Tools Libs Frameworks 
+3.  [Task 5](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-4) Project Structure & Testing Strategies and Tools Libs Frameworks
 
 
 
