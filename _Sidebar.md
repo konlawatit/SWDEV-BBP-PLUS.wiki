@@ -9,10 +9,13 @@
   * [Commit Message](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Commit-Message)
   * [Branching Strategy](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Branching-Strategy) 
 
-* [Task 4](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-4) Killer Feature
+* [Task 4](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-4) Killer FeatureProject Structure & Testing Strategies and Tools Libs Frameworks
   * [บันทึกข้อมูลรายรับ-รายจ่าย](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Flow-บันทึกข้อมูลรายรับ-รายจ่าย)
   * [List of tasks](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/List-of-Tasks)
   * [Deployment on target server](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Deployment)
   * [Demo and Review](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Demo-and-Review)
   * [Coding with Team](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Coding-with-Team)
+* [Task 5](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Structure-&-Testing-Strategies-and-Tools-Libs-Frameworks) Project Structure & Testing Strategies and Tools Libs Frameworks
+  * [Project Structure](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Structure)
+  * [Testing Strategies and Tools](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/List-of-Tasks)
 
