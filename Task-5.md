@@ -4,17 +4,8 @@
 * [Front and Back](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Structure)
 * Responsibility
 
-### Testing Strategies
-- [x] Unit test
+### [Testing Strategies](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Testing-strategies)
 
-  * Integration Testing
-
-
-- [x] Component Testing
-  * Contract test
-
-
-- [x] End-to-End Testing
 
 ### Testing for your project
 * Frontend
