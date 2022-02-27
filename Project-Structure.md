@@ -48,3 +48,29 @@
 
 ## Backend
 
+![](https://cdn.discordapp.com/attachments/936914602225172501/947523164580237342/unknown.png)
+
+### API Get Accounting List By Email
+* Controllers Layer
+   * เป็น API ที่ใช้ในหน้า Accounting สำหรับการดึงข้อมูลรายรับ-รายจ่าย ของผู้ใช้งาน โดยจะรับ Email เพื่อไปดึงข้อมูลรายรับ-รายจ่ายที่มี Email ที่ตรงกันจาก Database และส่งข้อมูลกลับให้ Frontend
+* Service Layer
+   * นำ Email ของ User ไปค้นหาใน Database เพื่อดึงข้อมูลรายการรายรับ-รายจ่ายของ User นั้นๆ และทำการส่งข้อมูลกลับ Frontend ในรูปแบบ json
+* Data Access Layer
+   * ใช้ Repository เพื่อดึงข้อมูลที่ต้องการใน Database
+
+### API Add Accounting By Email
+* Controllers Layer
+  * เป็น API ที่ใช้ในหน้า Accounting สำหรับการเพิ่มข้อมูลรายรับ-รายจ่าย ของผู้ใช้งาน โดยจะรับ Email, Title, Date, Amount, Type, Description เพื่อไปเพิ่มข้อมูลรายรับ-รายจ่าย ใน Database ตาม Email ที่ได้รับมา และตอบกลับ Frontend เพื่อยืนยันว่าเพิ่มข้อมูลสำเร็จ
+* Service Layer
+  * นำ Email ที่ได้รับมา ไปค้นหาใน Database และทำการเพิ่มข้อมูล Title, Date, Amount, Type, Description เข้า Database และตอบกลับฝั่ง Frontend เมื่อเพิ่มข้อมูลเสร็จสิ้นหรือมีปัญหา
+* Data Access Layer
+  * ใช้ Repository เพื่อดึงข้อมูลที่ต้องการใน Database
+
+### API Get Accounting By Bank
+* Controllers Layer
+  * เป็น API ที่ใช้ในหน้า Accounting สำหรับการดึงข้อมูลรายรับ-รายจ่าย จาก Statement การโอนเงินที่ได้มีการแจ้งเตือนเข้า Email ของผใชงาน โดยจะรบขอมล Email และสงขอมลกลบให Frontend
+* Service Layer
+  * นำ Email ทไดรบมา ไปดง token ทไดเกบใน Database เพอใชสำหรบการขอการเขาถงขอมลใน Email ของผใชงาน และทำการนำขอมลทไดมาจดรปแบบ โดยจะเกบเฉพาะขอมล Statement การโอนเงน และนำขอมลบนทกเขาฐานขอมล และสงขอมลกลบฝง Frontend ในรปแบบ json
+* Data Access Layer
+  * ใช Repository เพอดงขอมลทตองการใน Database
+
