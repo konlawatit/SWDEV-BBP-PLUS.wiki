@@ -7,9 +7,8 @@
 ### [Testing Strategies](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Testing-strategies)
 
 
-### Testing for your project
-* Frontend
-* Backend
+### [Testing for your project](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Testing-for-your-project)
+
 
 ### Result
 * Test result
