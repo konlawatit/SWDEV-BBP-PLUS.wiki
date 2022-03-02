@@ -18,5 +18,18 @@
     * เมื่อเรียกใช้ผ่าน method:POST ด้วย path "/add" โดยมีการส่งข้อมูลในส่วนของ body จะทำการเพิ่มรายการข้อมูลใหม่และจะตอบกลับเป็น object ที่มี key "message" และ value เป็น "success"  
 
 ## Component test
+* Frontend
+  * ทดสอบเรียกหน้า Accounting จาก หน้า Dashboard ได้อย่างถูกต้อง
+  * ส่งข้อมูลราบรับรายรายจ่ายจากหน้า Accounting ไปยัง Acctlist component ได้อย่างถูกต้อง
+  * ส่งข้อมูลราบรับรายรายจ่ายจากหน้า Accounting ไปยัง Barchart component ได้อย่างถูกต้อง
+  * ส่งข้อมูลราบรับรายรายจ่ายจากหน้า Accounting ไปยัง Linechart component ได้อย่างถูกต้อง
+* Backend
+  * ทดสอบการเรียกใช้ทุก Function ใน Accounting Service
 
 ## End-to-End
+* Frontend
+  * ทดสอบทุกการทำงานใน feature accounting
+* Backend
+  * ทดสอบทุกการเรียกใช้ API ใน Flow ว่าทำงานถูกต้องหรือไม่ โดยต่อกับ database จริง
+
+
