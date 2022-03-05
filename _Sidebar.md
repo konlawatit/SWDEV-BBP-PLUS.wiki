@@ -19,7 +19,7 @@
   * [Project Structure](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Structure)
   * [Testing Strategies](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Testing-strategies)
 
-  * [Testing for project](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Testing-strategies)
+  * [Testing for project](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Testing-for-project)
 
   * Result
       * [Test result & Test coverage](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Test-result-&-Test-coverage)
