@@ -24,6 +24,6 @@
       * Backend
 
   * Result
-      * Test result
-      * Code/test coverage
+      * [Test result & Test coverage](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Test-result-&-Test-coverage)
+      * [Code](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Code-Test)
 
