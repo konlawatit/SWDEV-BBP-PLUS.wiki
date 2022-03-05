@@ -23,10 +23,10 @@
 ### Line Change And Commit Of Wiki And Code
 |No.|Name|Line Change (%)|Commit (%)|
 |--------|--------|--------|--------|
-|62070006|Krisakorn Amnajsatit|xx%|xx%|
-|62070007|Konlawat Hutsaithong|xx%|xx%|
-|62070033|Jirayu Klewakla|xx%|xx%|
-|62070051|Yannawut Sreetong|xx%|xx%|
-|62070071|Deachathorn Khampim|xx%|xx%|
-|62070072|Taweewat Srimek |xx%|xx%|
+|62070006|Krisakorn Amnajsatit|16.04%|16%|
+|62070007|Konlawat Hutsaithong|17.53%|14%|
+|62070033|Jirayu Klewakla|16.48%|26%|
+|62070051|Yannawut Sreetong|17.18%|10%|
+|62070071|Deachathorn Khampim|16.22%|17%|
+|62070072|Taweewat Srimek |16.54%|17%|
 
