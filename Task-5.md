@@ -38,6 +38,6 @@
 |62070033|Jirayu Klewakla|0%|0%|
 |62070051|Yannawut Sreetong|28.10%|12%|
 |62070071|Deachathorn Khampim|0%|0%|
-|62070072|Taweewat Srimek |0%|2%|
+|62070072|Taweewat Srimek |0.25%|2%|
 
 
