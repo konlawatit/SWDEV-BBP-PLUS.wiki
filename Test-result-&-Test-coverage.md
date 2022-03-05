@@ -10,3 +10,8 @@
 * End-to-End Testing
 <img src="https://cdn.discordapp.com/attachments/936914602225172501/949695725896335420/unknown.png" />
 
+### Backend
+* Unit Testing
+* Component Testing
+* End-to-End Testing
+
