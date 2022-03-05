@@ -18,7 +18,7 @@
 
 ### Result
 * Test result & Test coverage
-* Code
+* [Code](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Code-Test)
 
 ### Line Change And Commit Of Wiki And Code
 |No.|Name|Line Change (%)|Commit (%)|
