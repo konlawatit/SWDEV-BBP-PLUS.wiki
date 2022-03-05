@@ -8,6 +8,7 @@
 <img src="https://cdn.discordapp.com/attachments/936914602225172501/949695150987313193/unknown.png" />
 
 * End-to-End Testing
+<img src="https://cdn.discordapp.com/attachments/936914602225172501/949696512194129940/unknown.png" />
 <img src="https://cdn.discordapp.com/attachments/936914602225172501/949695725896335420/unknown.png" />
 
 ### Backend
