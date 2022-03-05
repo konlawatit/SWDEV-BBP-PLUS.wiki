@@ -17,8 +17,8 @@
 
 
 ### Result
-* Test result
-* Code/test coverage
+* Test result & Test coverage
+* Code
 
 ### Line Change And Commit Of Wiki And Code
 |No.|Name|Line Change (%)|Commit (%)|
