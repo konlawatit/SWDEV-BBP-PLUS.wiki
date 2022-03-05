@@ -3,7 +3,7 @@
   * Frontend : Jest
   * Backend : Jest
 * Component Testing
-  * Frontend : jest
+  * Frontend : Jest
   * Backend : Jest
 * End-to-End Testing
   * Frontend : Cypress
