@@ -66,11 +66,3 @@
 * Data Access Layer
   * ใช้ Repository เพื่อดึงข้อมูลที่ต้องการใน Database
 
-### API Get Accounting By Bank
-* Controllers Layer
-  * เป็น API ที่ใช้ในหน้า Accounting สำหรับการดึงข้อมูลรายรับ-รายจ่าย จาก Statement การโอนเงินที่ได้มีการแจ้งเตือนเข้า Email ของผู้ใชงาน โดยจะรับข้อมูล Email และส่งข้อมูลกลับให้ Frontend
-* Service Layer
-  * นำ Email ที่ได้รับมา ไปยัง token ที่ไดเก็บใน Database เพื่อใช้สำหรับการขอการเขาถึงข้อมูลใน Email ของผู้ใช้งาน และทำการนำข้อมูลที่ได้มาจัดรูปแบบ โดยจะเก็บเฉพาะข้อมูล Statement การโอนเงิน และนำข้อมูลบนทุกเข้าฐานข้อมูล และส่งข้อมูลกลับฝั่ง Frontend ในรูปแบบ json
-* Data Access Layer
-  * ใช้ Repository เพื่อดูข้อมูลที่ต้องการใน Database
-
