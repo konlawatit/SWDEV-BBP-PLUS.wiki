@@ -28,26 +28,8 @@ npm run unit-test
 npm run component-test
 ```
 * End-to-End Testing
- > should "npm run dev" in another terminal
+ > Must "npm run dev" in another terminal
 ```
 npm run dev
 npm run e2e-test
-```
-
-### Backend
-```
-
-```
-
-* Unit Testing
-```
-
-```
-* Component Testing
-```
-
-```
-* End-to-End Testing
-```
-
 ```
