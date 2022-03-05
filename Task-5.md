@@ -13,7 +13,7 @@
 ### [Testing Strategies](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Testing-strategies)
 
 
-### [Testing for project](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Testing-for-your-project)
+### [Testing for project](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Testing-strategies)
 
 
 ### Result
