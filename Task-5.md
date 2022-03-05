@@ -3,6 +3,12 @@
 ### Project structure
 * [Front and Back](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Project-Structure)
 * Responsibility
+  * 62070006 Krisakorn Amnajsatit Coding
+  * 62070007 Konlawat Hutsaithong Coding
+  * 62070033 Jirayu Klewakla Wiki
+  * 62070051 Yannawut Sreetong Coding
+  * 62070071 Deachathorn Khampim Wiki
+  * 62070072 Taweewat Srimek Wiki
 
 ### [Testing Strategies](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Testing-strategies)
 
