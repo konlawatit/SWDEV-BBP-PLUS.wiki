@@ -7,7 +7,7 @@
 3.  [Task 3](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Commit-Message--and-Branching-Strategy) Commit Message and Branching Strategy + แก้Flow
 3.  [Task 4](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-4) Killer Feature
 3.  [Task 5](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-5) Project Structure & Testing Strategies
-3.  [Task 6]()Continuous Integration and Continuous Deployment
+3.  [Task 6](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-6) Continuous Integration and Continuous Deployment
 
 
 
