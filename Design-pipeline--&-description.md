@@ -1,5 +1,5 @@
 ## Frontend
-<img src="https://user-images.githubusercontent.com/80274964/159157388-20f90b77-3085-442d-9d32-572ad5ddf3d1.jpg" alt="" width="1200" height="250"/>
+<img src="https://user-images.githubusercontent.com/80274964/159157388-20f90b77-3085-442d-9d32-572ad5ddf3d1.jpg" alt="" width="1200" height="200"/>
 
 ### Pull Code
 ```
