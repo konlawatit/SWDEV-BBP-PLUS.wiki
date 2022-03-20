@@ -1,5 +1,5 @@
 ## Frontend
-<img src="https://user-images.githubusercontent.com/80274964/159157388-20f90b77-3085-442d-9d32-572ad5ddf3d1.jpg" alt="" width="1200" height="200"/>
+<img src="https://cdn.discordapp.com/attachments/936914602225172501/955081252539617280/unknown.png" alt="" width="1085" height="295"/>
 
 ### Pull Code
 ```
