@@ -66,7 +66,7 @@ stage('Component Testing Report') {
  * Stage 6 ทำการแสดง Component Test Report โดยใช้คำสั่ง `cd backend && npm run component-test-report`
 
 
-### C
+### Create Coverage Report
 ```
 stage('Create Coverage Report') {
             steps {
