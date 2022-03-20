@@ -17,13 +17,9 @@ stages {
 
 ### Download dependency
 ```
-pipeline {
-    agent any
-
-    stages {
-        stage('Pull Code') {
+stage('Download dependency') {
             steps {
-                git branch: 'main', url: 'https://github.com/konlawatit/SWDEV-BBP-PLUS'
+                sh 'cd backend && npm install'
             }
         }
 ```
