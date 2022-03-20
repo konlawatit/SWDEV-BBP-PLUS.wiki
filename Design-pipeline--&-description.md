@@ -83,29 +83,29 @@ pipeline {
 ```
 
 ```
- * 
+ * Stage 1 ทำการดึง Code มาจาก Branch `main` ของโปรเจค
 
 ### Download dependency
 ```
 
 ```
- * 
+ * Stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค โดยใช้คำสั่ง `cd frontend && npm install`
 
 ### Unit testing
 ```
 
 ```
- * 
+ * Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง `cd frontend && npm run unit-test`
 
 ### Component testing
 ```
 
 ```
- * 
+ * Stage 4 ทำการทดสอบในรูปแบบของ Component Test โดยใช้คำสั่ง `cd frontend && npm run component-test`
 
 ### End-to-End Testing
 ```
 
 ```
- * 
+ * Stage 5 ทำการทดสอบในรูปแบบของ End-to-End Testing โดยใช้คำสั่ง `cd frontend && npm run e2e-test || exit 0`
 
