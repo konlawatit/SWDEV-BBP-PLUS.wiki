@@ -23,7 +23,7 @@ stage('Download dependency') {
             }
         }
 ```
- * Stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค โดยใช้คำสั่ง `cd frontend && npm install`
+ * Stage 2 ทำการดาวน์โหลดและติดตั้ง Dependency ต่าง ๆ ของตัวโปรเจค โดยใช้คำสั่ง `cd backend && npm install`
 
 ### Unit testing
 ```
@@ -33,7 +33,17 @@ stage('Unit Testing') {
             }
         }
 ```
- * Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง `cd frontend && npm run unit-test`
+ * Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง `cd backend && npm run unit-test`
+
+### Unit Testing Report
+```
+stage('Unit Testing Report') {
+            steps {
+                sh 'cd backend && npm run unit-test-report'
+            }
+        }
+```
+ * Stage 4 ทำการแสดง Unit Test Report โดยใช้คำสั่ง `cd backend && npm run unit-test-report`
 
 ### Component testing
 ```
@@ -43,15 +53,26 @@ stage('Component Testing') {
             }
         }
 ```
- * Stage 4 ทำการทดสอบในรูปแบบของ Component Test โดยใช้คำสั่ง `cd frontend && npm run component-test`
+ * Stage 5 ทำการทดสอบในรูปแบบของ Component Test โดยใช้คำสั่ง `cd backend && npm run component-test`
 
-### Deployment
+### Component Testing Report
 ```
-stage('Deployment') {
+stage('Component Testing Report') {
             steps {
-                echo '---------------------------- Deployment ----------------------------'
+                sh 'cd backend && npm run component-test-report'
+            }
+        }
+```
+ * Stage 6 ทำการแสดง Component Test Report โดยใช้คำสั่ง `cd backend && npm run component-test-report`
+
+
+### C
+```
+stage('Create Coverage Report') {
+            steps {
+                echo 'code coverage report'
                 // sh ''
             }
         }
 ```
- * Stage 5 ทำการ Deploy โปรเจค
+ * Stage 7 ทำการสร้าง Coverage report
