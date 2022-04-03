@@ -13,3 +13,9 @@ To exclude files not relevant to the build (without restructuring your source re
 
 Don’t install unnecessary packages
 To reduce complexity, dependencies, file sizes, and build times, avoid installing extra or unnecessary packages just because they might be “nice to have.” For example, you don’t need to include a text editor in a database image.
+
+Dockerfile instructions
+These recommendations are designed to help you create an efficient and maintainable Dockerfile.
+FROM
+Dockerfile reference for the FROM instruction
+Whenever possible, use current official images as the basis for your images. We recommend the Alpine image as it is tightly controlled and small in size (currently under 6 MB), while still being a full Linux distribution.
