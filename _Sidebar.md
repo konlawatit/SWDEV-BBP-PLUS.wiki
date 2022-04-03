@@ -31,6 +31,10 @@
 * [Task 7](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task7) Continuous Integration and Continuous Deployment : Deployment
   * [Frontend Design pipeline & description](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Frontend-Design-pipeline--&-description)
   * [Backend Design pipeline & description](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Backend-Design-pipeline-&-description)
-  * [Docker](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Docker)
+  * Build and push Docker image
+    * [Frontend](https://hub.docker.com/r/konlawatit/team-13-frontend)
+    * [Backend](https://hub.docker.com/r/konlawatit/team-13-backend)
+  * [สรุป Dockerfile](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-dockerfile)
+  * [Best practices for writing Dockerfiles](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Best-practices-for-writing-Dockerfiles)
   * [ข้อมูลของ stat จาก wiki และ code](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-7-%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B8%82%E0%B8%AD%E0%B8%87-stat-%E0%B8%88%E0%B8%B2%E0%B8%81-wiki-%E0%B9%81%E0%B8%A5%E0%B8%B0-code)
 
