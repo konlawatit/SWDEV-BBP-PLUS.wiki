@@ -4,8 +4,8 @@
 |2022/03/28|100|50|50|
 
 ### Build and push Docker image
-* Frontend https://hub.docker.com/user/team-13-frontend:1.0
-* Backend https://hub.docker.com/user/team-13-backend:1.0
+* Frontend 1.0 https://hub.docker.com/r/konlawatit/team-13-frontend
+* Backend 1.0 https://hub.docker.com/r/konlawatit/team-13-backend
 
 ### สรุปการสร้าง Dockerfile
 
