@@ -1,3 +1,8 @@
+## Update Pipeline
+### Frontend 
+* [Design Pipeline Frontend](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Frontend-Design-pipeline--&-description)
+### Backend 
+* [Design Pipeline Backend](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Backend-Design-pipeline-&-description)
 ### Build and push Docker image
 * Frontend 1.0 https://hub.docker.com/r/konlawatit/team-13-frontend
 * Backend 1.0 https://hub.docker.com/r/konlawatit/team-13-backend
