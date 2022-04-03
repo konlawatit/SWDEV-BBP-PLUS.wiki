@@ -59,5 +59,9 @@ CMD ["yarn", "run", "start"]
 ใช้คำสั่ง RUN ที่อ่านง่าย เข้าใจ และสามารถปรับปรุงได้ง่ายขึ้น
 
 COPY resource ฝั่ง frontend ไปยัง container
+```
+CMD ["npm", "start"]
+```
+ใช้ CMD ในรูปแบบของ array
 
-COPY เฉพาะฝั่ง client
+
