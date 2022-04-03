@@ -3,6 +3,10 @@
 ```
 FROM node:16.13.0-alpine
 ```
+  2. กำหนด Environment variables
+```
+ENV PORT=3000
+```
   2. กำหนด Working Directory ที่ใช้สำหรับการทำงานที่เป็น Directory หลัก
 ```
 WORKDIR /usr/app/frontend
