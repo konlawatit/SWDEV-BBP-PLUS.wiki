@@ -8,7 +8,7 @@
 4.  [Task 4](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-4) Killer Feature
 5.  [Task 5](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-5) Project Structure & Testing Strategies
 6.  [Task 6](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-6) Continuous Integration and Continuous Deployment
-7.  [Task 7](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task7)
+7.  [Task 7](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task7) Continuous Integration and Continuous Deployment : Deployment
 
 
 
