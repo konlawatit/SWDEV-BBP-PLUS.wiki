@@ -1,14 +1,3 @@
-### Build and push Docker image
-* Frontend 1.0 https://hub.docker.com/r/konlawatit/team-13-frontend
-* Backend 1.0 https://hub.docker.com/r/konlawatit/team-13-backend
-
-### [สรุปการสร้าง Dockerfile](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-dockerfile)
-
-
-
-
-### สรุปเอกสารเรื่อง Best practices for writing Dockerfiles
-
 ### FrontEnd
 ```
 FROM node:16.13.0-alpine
