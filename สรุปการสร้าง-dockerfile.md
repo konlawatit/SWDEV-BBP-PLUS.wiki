@@ -1,17 +1,37 @@
 ### สรุปการสร้าง Dockerfile
 ## Frontend
+  1. 
 ```
 FROM node:16.13.0-alpine
 ```
+  2. 
 ```
-FROM node:16.13.0-alpine
+WORKDIR /usr/app/frontend
 ```
+  3. 
 ```
-FROM node:16.13.0-alpine
+COPY ./package.json .
 ```
+  4. 
 ```
-FROM node:16.13.0-alpine
+COPY yarn.lock .
 ```
+  5. 
 ```
-FROM node:16.13.0-alpine
+RUN yarn install
 ```
+  6. 
+```
+COPY . .
+```
+  7. 
+```
+RUN yarn run build
+```
+  8. 
+```
+CMD ["npm", "start"]
+```
+
+
+
