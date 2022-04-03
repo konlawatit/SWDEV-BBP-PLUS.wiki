@@ -33,5 +33,31 @@ RUN yarn run build
 CMD ["npm", "start"]
 ```
 
+## Backend
+  1. 
+```
+FROM node:16.13.0-alpine
+```
+  2. 
+```
+WORKDIR /usr/app/backend
+```
+  3. 
+```
+COPY ./package.json .
+```
+  4. 
+```
+RUN yarn install
+```
+  5. 
+```
+COPY . .
+```
+  6. 
+```
+CMD ["yarn", "run", "start"]
+```
+
 
 
