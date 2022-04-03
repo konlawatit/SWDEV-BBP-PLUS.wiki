@@ -37,6 +37,33 @@ pipeline {
 ```
  * Stage 3 ทำการทดสอบในรูปแบบของ Unit Test โดยใช้คำสั่ง `cd frontend && npm run unit-test`
 
+### Unit testing Report
+```
+     stage('Unit Testing Report') {
+            steps {
+                sh 'cd frontend && npm run unit-test-report'
+                publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./frontend/coverage/lcov-report",
+                        reportFiles: "index.html",
+                        reportName: 'Unit Test Coverage Report'
+                    ]
+
+                    publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: "./frontend/coverage",
+                        reportFiles: "report.html",
+                        reportName: 'Unit Test Report'
+                    ]
+            }
+        }
+```
+ * Stage 4 ทำการสร้าง Coverage report
+
 ### Component testing
 ```
      stage('Component Testing') {
@@ -45,7 +72,25 @@ pipeline {
             }
         }
 ```
- * Stage 4 ทำการทดสอบในรูปแบบของ Component Test โดยใช้คำสั่ง `cd frontend && npm run component-test`
+ * Stage 5 ทำการทดสอบในรูปแบบของ Component Test โดยใช้คำสั่ง `cd frontend && npm run component-test`
+
+### Component testing Report
+```
+     stage('Component Testing Report') {
+            steps {
+                sh 'cd frontend && npm run component-test-report'
+                publishHTML target: [
+                        allowMissing: false,
+                        alwaysLinkToLastBuild: false,
+                        keepAll: true,
+                        reportDir: './frontend/coverage/lcov-report',
+                        reportFiles: 'index.html',
+                        reportName: 'Component Test Coverage Report'
+                    ]
+            }
+        }
+```
+ * Stage 6 ทำการสร้าง Coverage report
 
 ### End-to-End Testing
 ```
@@ -55,7 +100,7 @@ pipeline {
             }
         }
 ```
- * Stage 5 ทำการทดสอบในรูปแบบของ End-to-End Testing โดยใช้คำสั่ง `cd frontend && npm run e2e-test || exit 0`
+ * Stage 7 ทำการทดสอบในรูปแบบของ End-to-End Testing โดยใช้คำสั่ง `cd frontend && npm run e2e-test || exit 0`
 ### Build
 ```
      stage('Build') {
@@ -64,7 +109,7 @@ pipeline {
             }
         }
 ```
- * Stage 6 ทำการ Build โปรเจคโดยใช้คำสั่ง `cd frontend && npm run build`
+ * Stage 8 ทำการ Build โปรเจคโดยใช้คำสั่ง `cd frontend && npm run build`
 ### Deployment
 ```
       stage('Deployment') {
@@ -76,4 +121,4 @@ pipeline {
     }
 }
 ```
- * Stage 7 ทำการ Deploy โปรเจค
+ * Stage 9 ทำการ Deploy โปรเจค
