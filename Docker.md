@@ -9,7 +9,7 @@
 
 ### สรุปเอกสารเรื่อง Best practices for writing Dockerfiles
 
-# FrontEnd
+### FrontEnd
 ```
 FROM node:16.13.0-alpine
 ```
@@ -36,7 +36,7 @@ RUN yarn run build
 CMD ["npm", "start"]
 ```
 
-#Backend
+### Backend
 ```
 FROM node:16.13.0-alpine
 ```
