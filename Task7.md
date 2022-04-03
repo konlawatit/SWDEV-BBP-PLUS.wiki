@@ -1,9 +1,8 @@
-# Update Pipeline
-### Frontend
-* http://128.199.188.21:8080/job/team-13-frontend/
-
-### Backend
-* http://128.199.188.21:8080/job/team-13-backend/
+## Update Pipeline
+### Frontend 
+* [Design Pipeline Frontend](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Frontend-Design-pipeline--&-description)
+### Backend 
+* [Design Pipeline Backend](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Backend-Design-pipeline-&-description)
 
 ### สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้ (2022/03/28 - 2022/04/03)
 ## Frontend
