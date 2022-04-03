@@ -9,6 +9,34 @@
 
 ### สรุปเอกสารเรื่อง Best practices for writing Dockerfiles
 
+```
+FROM node:16.13.0-alpine
+```
+```
+WORKDIR /usr/app/frontend
+```
+
+# Install PM2 globally
+# RUN yarn add pm2
+```
+COPY ./package.json .
+
+COPY yarn.lock .
+
+```
+```
+RUN yarn install
+
+COPY . .
+
+RUN yarn run build
+```
+```
+CMD ["npm", "start"]
+```
+
+
+
 Exclude with .dockerignore
 To exclude files not relevant to the build (without restructuring your source repository) use a .dockerignore file. This file supports exclusion patterns similar to .gitignore files. For information on creating one, see the .dockerignore file.
 
