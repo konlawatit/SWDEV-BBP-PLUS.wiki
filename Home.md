@@ -9,7 +9,7 @@
 5.  [Task 5](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-5) Project Structure & Testing Strategies
 6.  [Task 6](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-6) Continuous Integration and Continuous Deployment
 7.  [Task 7](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task7) Continuous Integration and Continuous Deployment : Deployment
-8.  [Task 8]() Continuous Integration and Continuous Deployment: Working with docker compose
+8.  [Task 8](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Task-8) Continuous Integration and Continuous Deployment: Working with docker compose
 
 
 
