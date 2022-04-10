@@ -1,7 +1,7 @@
 ## Update Pipeline
 * Front-end 
 * Back-end 
-* [การจัดการ versioning services]()
+* [การจัดการ versioning services](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3-versioning-services)
 * [ข้อดีและข้อเสียของการจัดการ versioning]()
 ### สรุปจำนวนครั้งในการ build แบบอัตโนมัติของทุกวันในสัปดาห์นี้ (2022/03/04 - 2022/04/12)
 * Frontend
