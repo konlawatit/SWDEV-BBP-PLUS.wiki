@@ -1,1 +1,23 @@
-...
+## 1. CODEBASE
+
+## 2. DEPENDENCY
+
+## 3. CONFIG
+
+## 4. Backing Services
+
+## 5. BUILD / RELEASE / RUN
+
+## 6. PROCESSES
+
+## 7. PORT BINDING
+
+## 8. CONCURRENCY
+
+## 9. DISPOSABILITY
+
+## 10. DEV/PROD PARITY
+
+## 11. LOGS
+
+## 12. ADMIN PROCESSES
