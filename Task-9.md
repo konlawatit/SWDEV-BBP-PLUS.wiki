@@ -11,4 +11,4 @@
 
 ## [Top 10 Docker Security](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/Top-10-Docker-Security)
 
-## [12 Factor]()
+## [12 Factor](https://github.com/konlawatit/SWDEV-BBP-PLUS/wiki/12-Factor)
